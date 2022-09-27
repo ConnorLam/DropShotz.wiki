@@ -1,5 +1,5 @@
 # MVP Feature List
-BadmintonTube, a media app, is a website for people to share their badminton highlights for other users to watch and comment on
+DropShot, a media app, is a website for people to share their badminton highlights for other users to watch and comment on
 
 ### 1. New account creation, log in, log out, and demo login
 
