@@ -33,22 +33,27 @@ BadmintonTube, a media app, is a website for people to share their badminton hig
   * Link to applications live site
   * Link to Wiki docs
 
-
-***
-# Bonus Features
 ### 6. Likes 
 
   * Logged in users are able to like and dislike a post
+  * All users are able to see how many likes / dislikes are on a post 
+  * Logged in users are able to take away their like or edit it 
 
-### 7. Favorites/Save for later
+### 7. Followers 
+
+  * Logged in users can follow and unfollow other users
+  * Users follower count will show on their page info
+  * List of who a user follows can be shown on profile
+  * All users can see the amount of followers a user has
+
+
+***
+# Bonus Features
+
+### 8. Favorites/Save for later
 
   * Logged in users can make a playlist that will allow them to save videos they like
 
-### 8. Followers 
-
-  * Logged in users can follow and unfollow other
-  * Users follower count will show on their page info
-  * List of who a user follows can be shown on profile
 
 ### 9. User Profile
   
