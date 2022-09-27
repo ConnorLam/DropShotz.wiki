@@ -60,7 +60,7 @@ GET /api/videos/:videoId/likes
 POST /api/videos/:videoId/likes
   * Add a like or dislike to a video
 
-PUT /api/likes/:likeId?
+PUT /api/likes/:likeId
   * update status of a like or dislike (can be used for delete and edit?)
 
 
