@@ -50,9 +50,9 @@ DropShot, a media app, is a website for people to share their badminton highligh
 ***
 # Bonus Features
 
-### 8. Favorites/Save for later
+### 8. Search Bar
 
-  * Logged in users can make a playlist that will allow them to save videos they like
+  * Users can search for a specific video through a search bar
 
 
 ### 9. User Profile
