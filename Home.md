@@ -1,2 +1,2 @@
-Welcome to the FlickTube wiki!
+Welcome to the DropShotz wiki!
 
